@@ -1,0 +1,4 @@
+paddleocr==2.6.1.3
+opencv-python
+numpy
+runpod
